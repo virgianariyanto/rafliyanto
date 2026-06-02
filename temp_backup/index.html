@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Muhammad Rafliyanto | Educator &amp; Community Leader</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed-variant": "#474742",
+                    "surface-container-highest": "#e2e2e5",
+                    "surface-dim": "#dadadd",
+                    "primary": "#0c2b5c",
+                    "error-container": "#ffdad6",
+                    "on-primary-container": "#adcbf7",
+                    "surface": "#f8f9fc",
+                    "surface-variant": "#e1e2e8",
+                    "on-error-container": "#93000a",
+                    "on-secondary-container": "#1e40af",
+                    "on-tertiary-container": "#9e9c96",
+                    "on-primary-fixed-variant": "#1d4ed8",
+                    "primary-container": "#0a2240",
+                    "primary-fixed-dim": "#a5c8f3",
+                    "on-error": "#ffffff",
+                    "tertiary-container": "#343430",
+                    "primary-fixed": "#d0e1fd",
+                    "background": "#f8f9fc",
+                    "on-secondary-fixed-variant": "#1e3a8a",
+                    "on-primary-fixed": "#001233",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-bright": "#f8f9fc",
+                    "surface-container": "#ecedf2",
+                    "inverse-primary": "#8ab4f8",
+                    "error": "#ba1a1a",
+                    "on-background": "#191c1e",
+                    "on-surface-variant": "#42474e",
+                    "inverse-surface": "#313030",
+                    "on-tertiary": "#ffffff",
+                    "secondary-fixed": "#93c5fd",
+                    "secondary-fixed-dim": "#60a5fa",
+                    "secondary": "#2563eb",
+                    "surface-container-low": "#f3f4f8",
+                    "on-surface": "#191c1e",
+                    "tertiary-fixed-dim": "#c9c6c0",
+                    "on-primary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-fixed": "#1c1c18",
+                    "tertiary": "#1f1f1b",
+                    "surface-tint": "#1e40af",
+                    "secondary-container": "#dbeafe",
+                    "on-secondary-fixed": "#172554",
+                    "tertiary-fixed": "#e5e2db",
+                    "outline": "#72777f",
+                    "surface-container-high": "#e7e8ee",
+                    "inverse-on-surface": "#f3f0ef",
+                    "outline-variant": "#c2c7cf"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "stack-lg": "64px",
+                    "margin-mobile": "20px",
+                    "stack-md": "32px",
+                    "container-max": "1120px",
+                    "stack-sm": "16px",
+                    "gutter": "32px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Libre Caslon Text"],
+                    "body-md": ["Manrope"],
+                    "headline-lg-mobile": ["Libre Caslon Text"],
+                    "headline-md": ["Libre Caslon Text"],
+                    "display-lg": ["Libre Caslon Text"],
+                    "label-md": ["Manrope"],
+                    "body-lg": ["Manrope"],
+                    "label-sm": ["Manrope"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "36px", "fontWeight": "600"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .bg-parchment { background-color: #fcf9f8; }
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 1px;
+            background-color: #c0c8c5;
+        }
+        .editorial-shadow {
+            box-shadow: 0 10px 30px rgba(13, 59, 52, 0.08);
+        }
+        
+        /* Premium Navigation Link Hover & Active Effects */
+        .nav-link {
+            position: relative;
+            transition: color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: #0c2b5c; /* Primary color */
+            transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            width: 100%;
+        }
+        .nav-link.active {
+            color: #0c2b5c !important;
+            font-weight: 700;
+        }
+
+        /* Mobile Menu Active Styling */
+        .mobile-nav-link.active {
+            color: #0c2b5c !important;
+            border-color: #0c2b5c !important;
+            font-weight: 700;
+            padding-left: 0.5rem;
+        }
+        .mobile-nav-link {
+            transition: all 0.2s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden">
+<!-- Navigation -->
+<header id="main-header" class="fixed top-0 left-0 right-0 z-40 bg-surface/80 backdrop-blur-md border-b border-outline-variant transition-all duration-300">
+    <div class="max-w-container-max mx-auto flex justify-between items-center px-margin-mobile md:px-stack-lg h-16 w-full">
+        <a href="#home" class="font-headline-md text-headline-md font-bold text-primary tracking-tight hover:opacity-90 transition-opacity">
+            Muhammad Rafliyanto<span class="text-secondary">.</span>
+        </a>
+        <nav class="hidden md:flex gap-8 items-center">
+            <a class="nav-link text-on-surface-variant font-medium font-label-md hover:text-primary pb-1" href="#home">Home</a>
+            <a class="nav-link text-on-surface-variant font-medium font-label-md hover:text-primary pb-1" href="#about">About</a>
+            <a class="nav-link text-on-surface-variant font-medium font-label-md hover:text-primary pb-1" href="#experience">Experience</a>
+            <a class="nav-link text-on-surface-variant font-medium font-label-md hover:text-primary pb-1" href="#education">Education</a>
+            <a class="nav-link text-on-surface-variant font-medium font-label-md hover:text-primary pb-1" href="#contact">Contact</a>
+        </nav>
+        
+        <!-- Action Button (Desktop Only) -->
+        <div class="hidden md:flex items-center">
+            <a href="#contact" class="px-5 py-2 bg-primary text-on-primary rounded-xl font-label-md transition-all duration-300 hover:scale-105 hover:bg-primary-container">
+                Let's Talk
+            </a>
+        </div>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button id="mobile-menu-btn" class="md:hidden text-primary p-2 focus:outline-none hover:bg-surface-variant/40 rounded-lg transition-colors" aria-label="Open Menu">
+            <span class="material-symbols-outlined text-2xl">menu</span>
+        </button>
+    </div>
+</header>
+
+<!-- Mobile Drawer Backdrop -->
+<div id="mobile-menu-backdrop" class="fixed inset-0 bg-black/40 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300" style="z-index: 45;"></div>
+
+<!-- Mobile Drawer -->
+<div id="mobile-menu-drawer" class="fixed top-0 right-0 h-full w-80 max-w-[85vw] bg-surface shadow-2xl transform translate-x-full transition-transform duration-300 ease-in-out flex flex-col border-l border-outline-variant" style="z-index: 50;">
+    <div class="flex items-center justify-between p-5 border-b border-outline-variant">
+        <span class="font-headline-md text-primary font-bold">Menu</span>
+        <button id="mobile-menu-close" class="text-primary p-2 hover:bg-surface-variant/40 rounded-lg transition-colors" aria-label="Close Menu">
+            <span class="material-symbols-outlined text-2xl">close</span>
+        </button>
+    </div>
+    <div class="flex flex-col gap-6 p-6 overflow-y-auto">
+        <a class="mobile-nav-link text-lg text-on-surface-variant hover:text-primary font-medium transition-colors border-b border-outline-variant/30 pb-3" href="#home">Home</a>
+        <a class="mobile-nav-link text-lg text-on-surface-variant hover:text-primary font-medium transition-colors border-b border-outline-variant/30 pb-3" href="#about">About</a>
+        <a class="mobile-nav-link text-lg text-on-surface-variant hover:text-primary font-medium transition-colors border-b border-outline-variant/30 pb-3" href="#experience">Experience</a>
+        <a class="mobile-nav-link text-lg text-on-surface-variant hover:text-primary font-medium transition-colors border-b border-outline-variant/30 pb-3" href="#education">Education</a>
+        <a class="mobile-nav-link text-lg text-on-surface-variant hover:text-primary font-medium transition-colors border-b border-outline-variant/30 pb-3" href="#contact">Contact</a>
+        <div class="mt-4">
+            <a href="#contact" class="w-full text-center block px-6 py-3 bg-primary text-on-primary rounded-xl font-label-md transition-transform hover:scale-[1.02]">
+                Connect With Me
+            </a>
+        </div>
+    </div>
+</div>
+
+<main class="pt-16">
+<!-- Hero Section -->
+<section class="relative min-h-[90vh] flex items-center px-margin-mobile md:px-stack-lg max-w-container-max mx-auto py-12 overflow-hidden" id="home">
+    <!-- Premium Background Glows -->
+    <div class="absolute top-1/4 left-0 w-72 h-72 bg-secondary/10 rounded-full blur-[100px] -z-10 animate-pulse" style="animation-duration: 8s;"></div>
+    <div class="absolute bottom-1/4 right-0 w-96 h-96 bg-primary/10 rounded-full blur-[120px] -z-10 animate-pulse" style="animation-duration: 12s;"></div>
+
+    <div class="grid md:grid-cols-12 gap-12 items-center w-full relative z-10">
+        <!-- Text Content (Col Span 7) -->
+        <div class="md:col-span-7 space-y-6">
+            <!-- Badge -->
+            <div class="inline-flex items-center gap-2 py-1.5 px-4 bg-secondary-container text-on-secondary-container rounded-full font-label-md uppercase tracking-wider text-xs font-bold border border-secondary/20">
+                <span class="w-1.5 h-1.5 rounded-full bg-secondary animate-ping"></span>
+                Educator &amp; Researcher
+            </div>
+            
+            <!-- Headline -->
+            <div class="space-y-2">
+                <h1 class="font-display-lg text-4xl md:text-5xl lg:text-6xl text-primary leading-tight font-bold tracking-tight">
+                    Muhammad Rafliyanto, <span class="font-serif italic font-medium text-secondary">M.Pd.</span>
+                </h1>
+                <p class="text-lg md:text-xl font-medium text-secondary/80 font-body-md">
+                    Bridging Islamic Education with Academic &amp; Research Excellence
+                </p>
+            </div>
+
+            <!-- Description -->
+            <p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl leading-relaxed">
+                A dedicated professional in Islamic Education and Research, committed to fostering intellectual growth and community leadership through scholarly excellence and institutional development.
+            </p>
+
+            <!-- Key Highlights (Cards) -->
+            <div class="grid grid-cols-3 gap-4 pt-2">
+                <div class="bg-surface-container/60 backdrop-blur-sm p-4 rounded-xl border border-outline-variant/40 hover:border-secondary/40 transition-colors">
+                    <span class="material-symbols-outlined text-secondary text-2xl mb-1">school</span>
+                    <h4 class="font-bold text-primary font-headline-md text-sm">UMM Alumnus</h4>
+                    <p class="text-xs text-on-surface-variant">Magister PAI</p>
+                </div>
+                <div class="bg-surface-container/60 backdrop-blur-sm p-4 rounded-xl border border-outline-variant/40 hover:border-secondary/40 transition-colors">
+                    <span class="material-symbols-outlined text-secondary text-2xl mb-1">menu_book</span>
+                    <h4 class="font-bold text-primary font-headline-md text-sm">Journal Editor</h4>
+                    <p class="text-xs text-on-surface-variant">KABILAH Journal</p>
+                </div>
+                <div class="bg-surface-container/60 backdrop-blur-sm p-4 rounded-xl border border-outline-variant/40 hover:border-secondary/40 transition-colors">
+                    <span class="material-symbols-outlined text-secondary text-2xl mb-1">diversity_3</span>
+                    <h4 class="font-bold text-primary font-headline-md text-sm">Founder</h4>
+                    <p class="text-xs text-on-surface-variant">Insan Madani Library</p>
+                </div>
+            </div>
+
+            <!-- Call to Actions -->
+            <div class="pt-4 flex flex-wrap gap-4 items-center">
+                <a class="px-8 py-3.5 bg-primary text-on-primary rounded-xl font-label-md transition-all duration-300 hover:scale-105 hover:shadow-lg hover:shadow-primary/20 flex items-center gap-2 group" href="#contact">
+                    Connect With Me
+                    <span class="material-symbols-outlined text-lg transition-transform group-hover:translate-x-1">arrow_forward</span>
+                </a>
+                <a class="px-8 py-3.5 border border-primary text-primary rounded-xl font-label-md transition-all duration-300 hover:bg-primary-container hover:text-white hover:border-primary-container flex items-center gap-2" href="#experience">
+                    View Portfolio
+                </a>
+            </div>
+        </div>
+
+        <!-- Image Gallery/Presentation (Col Span 5) -->
+        <div class="md:col-span-5 relative">
+            <!-- Decorative outline boxes behind image -->
+            <div class="absolute -inset-4 border border-secondary/20 rounded-2xl transform rotate-2 pointer-events-none -z-10"></div>
+            <div class="absolute -inset-2 bg-gradient-to-tr from-secondary/10 to-primary/5 rounded-2xl -z-10 transform -rotate-1 pointer-events-none"></div>
+
+            <!-- Main Image Wrapper -->
+            <div class="relative aspect-[4/5] rounded-2xl overflow-hidden editorial-shadow border border-outline-variant">
+                <img class="object-cover w-full h-full grayscale-[10%] hover:scale-105 transition-transform duration-700 ease-out" data-alt="A professional portrait of Muhammad Rafliyanto" src="rafli.jpeg"/>
+                <div class="absolute inset-0 bg-gradient-to-t from-primary/30 to-transparent"></div>
+            </div>
+
+            <!-- Floating Stats Badges -->
+            <div class="absolute -bottom-6 -left-6 bg-surface/90 backdrop-blur-md p-4 rounded-xl border border-outline-variant shadow-lg max-w-[160px] animate-bounce" style="animation-duration: 4s;">
+                <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-secondary text-2xl">verified</span>
+                    <div>
+                        <p class="text-xs text-on-surface-variant font-medium">GPA Magister</p>
+                        <p class="font-bold text-primary font-headline-md">3.95 / 4.00</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="absolute -top-6 -right-6 bg-surface/90 backdrop-blur-md p-4 rounded-xl border border-outline-variant shadow-lg max-w-[160px]">
+                <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-secondary text-2xl">article</span>
+                    <div>
+                        <p class="text-xs text-on-surface-variant font-medium">Research</p>
+                        <p class="font-bold text-primary font-headline-md">PAI &amp; Social</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- About Section -->
+<section class="py-stack-lg bg-surface-container-low" id="about">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-stack-lg">
+<div class="grid md:grid-cols-12 gap-gutter">
+<div class="md:col-span-5">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-stack-sm">Philosophy &amp; Vision</h2>
+<div class="w-20 h-1 bg-secondary mb-stack-md"></div>
+</div>
+<div class="md:col-span-7 space-y-stack-sm">
+<p class="font-body-lg text-body-lg text-on-surface-variant italic border-l-4 border-primary-fixed-dim pl-6 py-2">
+                            "Integrating traditional Islamic values with modern pedagogical research to create a balanced educational ecosystem."
+                        </p>
+<p class="font-body-md text-body-md text-on-surface">
+                            With an extensive background in Islamic Education from the University of Muhammadiyah Malang, my focus lies in the intersection of curriculum development, journal editorial excellence, and community empowerment. My role as an editor and educator is driven by a passion for intellectual rigor and social transformation.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience Section -->
+<section class="py-stack-lg max-w-container-max mx-auto px-margin-mobile md:px-stack-lg" id="experience">
+<div class="text-center mb-stack-lg">
+<h2 class="font-headline-lg text-headline-lg text-primary">Professional Journey</h2>
+<p class="font-label-md text-secondary uppercase tracking-widest mt-2">Work &amp; Leadership</p>
+</div>
+<div class="grid md:grid-cols-2 gap-stack-lg">
+<!-- Professional Column -->
+<div>
+<h3 class="font-headline-md text-headline-md text-primary-container mb-stack-sm flex items-center gap-2">
+<span class="material-symbols-outlined">work</span> Professional Work
+                    </h3>
+<div class="space-y-stack-md pl-4 border-l border-outline-variant">
+<!-- Role 1 -->
+<div class="relative pl-6">
+<div class="absolute left-[-5px] top-2 w-2 h-2 rounded-full bg-secondary"></div>
+<span class="font-label-sm text-secondary-fixed-variant">2023 — Present</span>
+<h4 class="font-headline-md text-headline-md mt-1">Editorial Team</h4>
+<p class="font-label-md text-primary font-bold">KABILAH: Journal of Social Community</p>
+<p class="font-body-md text-on-surface-variant mt-2">Managing scholarly submissions, coordinating peer reviews, and ensuring the highest standards of academic publishing in the social community sector.</p>
+</div>
+<!-- Role 2 -->
+<div class="relative pl-6">
+<div class="absolute left-[-5px] top-2 w-2 h-2 rounded-full bg-secondary"></div>
+<span class="font-label-sm text-secondary-fixed-variant">2022 — 2023</span>
+<h4 class="font-headline-md text-headline-md mt-1">Guru PAI</h4>
+<p class="font-label-md text-primary font-bold">Lembaga Pendidikan Al-Azhar</p>
+<p class="font-body-md text-on-surface-variant mt-2">Designing and delivering comprehensive Islamic Education curricula for diverse student bodies, focusing on ethical development and scriptural understanding.</p>
+</div>
+</div>
+</div>
+<!-- Organizational Column -->
+<div>
+<h3 class="font-headline-md text-headline-md text-primary-container mb-stack-sm flex items-center gap-2">
+<span class="material-symbols-outlined">groups</span> Leadership Roles
+                    </h3>
+<div class="space-y-stack-md pl-4 border-l border-outline-variant">
+<!-- Role 1 -->
+<div class="relative pl-6">
+<div class="absolute left-[-5px] top-2 w-2 h-2 rounded-full bg-secondary"></div>
+<span class="font-label-sm text-secondary-fixed-variant">2021 — 2024</span>
+<h4 class="font-headline-md text-headline-md mt-1">Founder &amp; Director</h4>
+<p class="font-label-md text-primary font-bold">Insan Madani Library</p>
+<p class="font-body-md text-on-surface-variant mt-2">Established a community literacy hub focused on bridging the gap in educational resources for local youth and fostering a culture of reading.</p>
+</div>
+<!-- Role 2 -->
+<div class="relative pl-6">
+<div class="absolute left-[-5px] top-2 w-2 h-2 rounded-full bg-secondary"></div>
+<span class="font-label-sm text-secondary-fixed-variant">2018 — 2020</span>
+<h4 class="font-headline-md text-headline-md mt-1">Regional Chairman</h4>
+<p class="font-label-md text-primary font-bold">Ikatan Pelajar Muhammadiyah (IPM)</p>
+<p class="font-body-md text-on-surface-variant mt-2">Led regional student initiatives, organized large-scale conferences, and advocated for student rights and educational reforms.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Education Section -->
+<section class="py-stack-lg bg-primary-container text-on-primary" id="education">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-stack-lg">
+<div class="flex flex-col md:flex-row justify-between items-end mb-stack-lg gap-4">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary-fixed">Academic Credentials</h2>
+<p class="font-body-md text-on-primary-container">University of Muhammadiyah Malang (UMM)</p>
+</div>
+<span class="material-symbols-outlined text-primary-fixed scale-150">school</span>
+</div>
+<div class="grid md:grid-cols-2 gap-gutter">
+<!-- Master's -->
+<div class="p-8 border border-on-primary-container rounded-xl hover:bg-primary-fixed/5 transition-colors group">
+<span class="font-label-sm text-primary-fixed-dim uppercase tracking-widest">Master of Education (M.Pd.)</span>
+<h3 class="font-headline-md text-headline-md mt-2 text-white">Magister Pendidikan Agama Islam</h3>
+<div class="flex items-center gap-4 mt-4">
+<div class="bg-primary px-3 py-1 rounded border border-primary-fixed-dim">
+<span class="font-label-md text-primary-fixed">GPA 3.95</span>
+</div>
+<span class="font-label-sm italic text-primary-fixed-dim">Graduated with Honors</span>
+</div>
+</div>
+<!-- Bachelor's -->
+<div class="p-8 border border-on-primary-container rounded-xl hover:bg-primary-fixed/5 transition-colors group">
+<span class="font-label-sm text-primary-fixed-dim uppercase tracking-widest">Bachelor of Education (S.Pd.)</span>
+<h3 class="font-headline-md text-headline-md mt-2 text-white">Pendidikan Agama Islam</h3>
+<div class="flex items-center gap-4 mt-4">
+<div class="bg-primary px-3 py-1 rounded border border-primary-fixed-dim">
+<span class="font-label-md text-primary-fixed">GPA 3.82</span>
+</div>
+<span class="font-label-sm italic text-primary-fixed-dim">Cum Laude Distinction</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills & Achievements -->
+<section class="py-stack-lg max-w-container-max mx-auto px-margin-mobile md:px-stack-lg">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-stack-md">Expertise &amp; Skills</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<!-- Skill Card -->
+<div class="p-6 bg-surface-container rounded-lg flex flex-col gap-2 hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined text-secondary">edit_note</span>
+<span class="font-label-md text-primary">Academic Writing</span>
+</div>
+<div class="p-6 bg-surface-container rounded-lg flex flex-col gap-2 hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined text-secondary">psychology</span>
+<span class="font-label-md text-primary">Curriculum Design</span>
+</div>
+<div class="p-6 bg-surface-container rounded-lg flex flex-col gap-2 hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined text-secondary">forum</span>
+<span class="font-label-md text-primary">Public Speaking</span>
+</div>
+<div class="p-6 bg-surface-container rounded-lg flex flex-col gap-2 hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined text-secondary">diversity_3</span>
+<span class="font-label-md text-primary">Community Leading</span>
+</div>
+<div class="p-6 bg-surface-container rounded-lg flex flex-col gap-2 hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined text-secondary">menu_book</span>
+<span class="font-label-md text-primary">Islamic Studies</span>
+</div>
+<div class="p-6 bg-surface-container rounded-lg flex flex-col gap-2 hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined text-secondary">history_edu</span>
+<span class="font-label-md text-primary">Journal Editorial</span>
+</div>
+<div class="p-6 bg-surface-container rounded-lg flex flex-col gap-2 hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined text-secondary">translate</span>
+<span class="font-label-md text-primary">Arabic &amp; English</span>
+</div>
+<div class="p-6 bg-surface-container rounded-lg flex flex-col gap-2 hover:bg-primary/5 transition-colors">
+<span class="material-symbols-outlined text-secondary">verified</span>
+<span class="font-label-md text-primary">Project Management</span>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-stack-lg bg-surface-container-high relative overflow-hidden" id="contact">
+<div class="absolute top-0 right-0 opacity-5 pointer-events-none">
+<span class="material-symbols-outlined text-[300px]" style="font-variation-settings: 'wght' 100">mail</span>
+</div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-stack-lg relative z-10">
+<div class="max-w-2xl">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-stack-sm">Let's Collaborate</h2>
+<p class="font-body-md text-on-surface-variant mb-stack-md">Open for research partnerships, educational consulting, and guest lecturing opportunities.</p>
+<div class="space-y-4">
+<a class="flex items-center gap-4 p-4 bg-surface rounded-xl border border-outline-variant hover:border-primary transition-all group" href="mailto:m.rafliyanto@email.com">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-primary-fixed group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">alternate_email</span>
+</div>
+<div>
+<p class="font-label-sm text-on-surface-variant">Email</p>
+<p class="font-label-md text-primary">m.rafliyanto@email.com</p>
+</div>
+</a>
+<a class="flex items-center gap-4 p-4 bg-surface rounded-xl border border-outline-variant hover:border-primary transition-all group" href="#">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-primary-fixed group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">public</span>
+</div>
+<div>
+<p class="font-label-sm text-on-surface-variant">LinkedIn</p>
+<p class="font-label-md text-primary">linkedin.com/in/mrafliyanto</p>
+</div>
+</a>
+<div class="flex items-center gap-4 p-4 bg-surface rounded-xl border border-outline-variant">
+<div class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-primary-fixed">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<p class="font-label-sm text-on-surface-variant">Location</p>
+<p class="font-label-md text-primary">Malang, East Java, Indonesia</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-stack-md px-margin-mobile md:px-stack-lg flex flex-col md:flex-row justify-between items-center gap-4 bg-surface-container border-t border-outline-variant">
+<div class="font-headline-md text-headline-md text-primary">Muhammad Rafliyanto</div>
+<div class="flex flex-col md:flex-row items-center gap-6">
+<div class="flex gap-4 font-label-md">
+<a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Academic Profile</a>
+<a class="text-on-surface-variant hover:text-secondary transition-colors" href="#">Privacy Policy</a>
+</div>
+<p class="font-body-md text-label-md text-on-surface-variant">© 2024 Muhammad Rafliyanto. All rights reserved.</p>
+</div>
+</footer>
+<script>
+        // Smooth scroll implementation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    targetElement.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Mobile Menu Drawer Logic
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenuClose = document.getElementById('mobile-menu-close');
+        const mobileMenuBackdrop = document.getElementById('mobile-menu-backdrop');
+        const mobileMenuDrawer = document.getElementById('mobile-menu-drawer');
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+        function openMobileMenu() {
+            mobileMenuDrawer.classList.remove('translate-x-full');
+            mobileMenuBackdrop.classList.remove('pointer-events-none', 'opacity-0');
+            mobileMenuBackdrop.classList.add('opacity-100');
+            document.body.style.overflow = 'hidden'; // Prevent body scrolling
+        }
+
+        function closeMobileMenu() {
+            mobileMenuDrawer.classList.add('translate-x-full');
+            mobileMenuBackdrop.classList.remove('opacity-100');
+            mobileMenuBackdrop.classList.add('opacity-0', 'pointer-events-none');
+            document.body.style.overflow = ''; // Restore body scrolling
+        }
+
+        if (mobileMenuBtn) mobileMenuBtn.addEventListener('click', openMobileMenu);
+        if (mobileMenuClose) mobileMenuClose.addEventListener('click', closeMobileMenu);
+        if (mobileMenuBackdrop) mobileMenuBackdrop.addEventListener('click', closeMobileMenu);
+
+        // Close drawer when link is clicked
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', closeMobileMenu);
+        });
+
+        // Header scroll effect and Scroll Spy Active Nav logic
+        const mainHeader = document.getElementById('main-header');
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        function onScroll() {
+            const scrollPos = window.scrollY;
+
+            // Header shadow/blur transition on scroll
+            if (mainHeader) {
+                if (scrollPos > 30) {
+                    mainHeader.classList.add('editorial-shadow');
+                    mainHeader.classList.remove('border-transparent');
+                } else {
+                    mainHeader.classList.remove('editorial-shadow');
+                }
+            }
+
+            // Scroll Spy logic
+            let currentActiveId = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 120; // offset for sticky header
+                const sectionHeight = section.offsetHeight;
+                if (scrollPos >= sectionTop && scrollPos < sectionTop + sectionHeight) {
+                    currentActiveId = section.getAttribute('id');
+                }
+            });
+
+            if (currentActiveId) {
+                // Update desktop links
+                navLinks.forEach(link => {
+                    if (link.getAttribute('href') === `#${currentActiveId}`) {
+                        link.classList.add('active');
+                    } else {
+                        link.classList.remove('active');
+                    }
+                });
+
+                // Update mobile links
+                mobileNavLinks.forEach(link => {
+                    if (link.getAttribute('href') === `#${currentActiveId}`) {
+                        link.classList.add('active');
+                    } else {
+                        link.classList.remove('active');
+                    }
+                });
+            }
+        }
+
+        window.addEventListener('scroll', onScroll);
+        // Run on initial load too
+        window.addEventListener('DOMContentLoaded', onScroll);
+        // Sometimes DOMContentLoaded has fired, so also run immediately
+        onScroll();
+    </script>
+</body></html>
